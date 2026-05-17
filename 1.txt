@@ -1,0 +1,3 @@
+cd ~/Downloads
+./arduino-ide_2.3.6_Linux_64bit.AppImage --no-sandbox
+
